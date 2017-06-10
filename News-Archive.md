@@ -1,5 +1,3 @@
-# News Archive
-
 ## 2008
 
 ### Feburary
