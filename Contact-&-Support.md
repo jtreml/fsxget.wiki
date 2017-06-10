@@ -2,8 +2,8 @@ Whether you're interested in using FSXGET, want to contribute and work on the ap
 
 
 
-**To report bugs you encountered while using the program as well as suggestions of new features for future versions, please do not use e-mail but the [discussion page](http://www.codeplex.com/fsxget/Thread/List.aspx) and the [issue tracker](http://www.codeplex.com/fsxget/WorkItem/AdvancedList.aspx).**
+**To report bugs you encountered while using the program as well as suggestions of new features for future versions, please do not use e-mail but <strike>the [discussion page](http://www.codeplex.com/fsxget/Thread/List.aspx) and</strike> the [issue tracker](https://github.com/jtreml/fsxget/issues).**
 
 
 
-To stay up to date about latest developments you can also subscribe to the FSXGET mailinglist [mailinglist@fsxget.com](mailto:mailinglist-request@fsxget.com?subject=subscribe). If you'd like to be informed about new releases, please use the [RSS feed for releases](http://www.codeplex.com/fsxget/Project/ProjectRss.aspx?ProjectRSSFeed=codeplex%3a%2f%2frelease%2ffsxget) and subscribe to it with your preferred RSS agregator.
+<strike>To stay up to date about latest developments you can also subscribe to the FSXGET mailinglist [mailinglist@fsxget.com](mailto:mailinglist-request@fsxget.com?subject=subscribe). If you'd like to be informed about new releases, please use the [RSS feed for releases](http://www.codeplex.com/fsxget/Project/ProjectRss.aspx?ProjectRSSFeed=codeplex%3a%2f%2frelease%2ffsxget) and subscribe to it with your preferred RSS agregator.</strike>
