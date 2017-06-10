@@ -1,5 +1,3 @@
-# Road Map
-
 [Current Status](#current), [Future Plans](#future)
 
 ## <a name="current">Current Status</a>
