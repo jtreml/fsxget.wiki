@@ -6,7 +6,7 @@ _Not yet available._
 
 ## <a name="howto">HowTos</a>
 
-* Run FSXGET on a PC different from the one FSX is running on. [More...](HowTo_SimConnect_Network_Configuration)
+* Run FSXGET on a PC different from the one FSX is running on. [More...](HowTo---SimConnect-Network-Configuration)
 
 ## <a name="faq">FAQs</a>
 
