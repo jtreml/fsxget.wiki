@@ -1,7 +1,3 @@
-# Contact & Support
-
-
-
 Whether you're interested in using FSXGET, want to contribute and work on the application as a developer or you have technical questions and need support, feel free to write them to [mail@fsxget.com](mailto:mail@fsxget.com).
 
 
