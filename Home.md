@@ -1,6 +1,4 @@
-# FSXGET Wiki
-
-## Table of contents
+**Table of Contents**
 
 1. [News Archive](News-Archive)
 1. [Road Map](Road-Map)
