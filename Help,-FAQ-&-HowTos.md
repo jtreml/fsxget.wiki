@@ -1,5 +1,3 @@
-# Help, FAQ, HowTos
-
 [Help Section](#help), [HowTos](#howto), [FAQ](#faq)
 
 ## <a name="help">Help Section</a>
