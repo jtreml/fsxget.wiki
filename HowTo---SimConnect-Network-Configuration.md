@@ -3,9 +3,9 @@ This HowTo article describes how to configure FSXGET to run on a PC different fr
 ## Step by Step Setup Guide
 _Step 0) I assume you have on computer with FSX installed and another one with Google Earth installed._
 
-**Step 1) [Download FSXGET](http://www.codeplex.com/fsxget/Release/ProjectReleases.aspx) and install it on the same computer on which you've installed Google Earth.**
+**Step 1) [Download FSXGET](https://github.com/jtreml/fsxget/releases) and install it on the same computer on which you've installed Google Earth.**
 
-**Step 2) [Download the SimConnect Config Tool](http://www.codeplex.com/simconnectconfigtool/Release/ProjectReleases.aspx) and install it on the computer on which you've installed Flight Simulator X.**
+**Step 2) [Download the SimConnect Config Tool](https://github.com/jtreml/simconnect-config-tool/releases) and install it on the computer on which you've installed Flight Simulator X.**
 
 **Step 3) Run the SimConnect Config Tool (from the Start menu) on this computer and set it up according to the images below.**
 
