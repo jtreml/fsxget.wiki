@@ -1,3 +1,6 @@
+FSXGET Wiki
+Table of contents
+
 1. [News Archive](News-Archive)
 1. [Road Map](Road-Map)
 1. [Help, FAQ & HowTos](Help,-FAQ-&-HowTos)
