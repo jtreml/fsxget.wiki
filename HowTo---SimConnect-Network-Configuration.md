@@ -12,6 +12,7 @@ _Step 0) I assume you have on computer with FSX installed and another one with G
 ![](HowTo_SimConnect_Network_Configuration_cfgtool_01.png)
 
 ![](HowTo_SimConnect_Network_Configuration_cfgtool_02.png)
+
 _In the address field, '0.0.0.0' is NOT a mistake. You can leave this as it is!_
 
 ![](HowTo_SimConnect_Network_Configuration_cfgtool_03.png)
@@ -21,9 +22,11 @@ _In the address field, '0.0.0.0' is NOT a mistake. You can leave this as it is!_
 ![](HowTo_SimConnect_Network_Configuration_fsxget_01.png)
 
 ![](HowTo_SimConnect_Network_Configuration_fsxget_02.png)
+
 _In the address field here, you MUST enter the address OR hostname of the computer that will run Flight Simulator X._
 
 ![](HowTo_SimConnect_Network_Configuration_fsxget_03.png)
+
 _Exit FSXGET and restart it._
 
 **Step 5) Done!**
